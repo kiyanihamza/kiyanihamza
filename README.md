@@ -6,7 +6,7 @@
 <!-- Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Cloud+%26+Infrastructure+Engineer+%E2%98%81%EF%B8%8F;Automating+Cloud+Secured+Infrastructures+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Cloud+%26+Infrastructure+Engineer+%E2%98%81%EF%B8%8F;Multi-Cloud+%26+DevSecOps+Specialist+%F0%9F%94%92;Automating+Landing+Zones+%26+CI%2FCD+Pipelines+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -32,14 +32,11 @@ name: Hamza Kiyani
 role: Cloud & Infrastructure Engineer | DevSecOps
 location: France 🇫🇷
 
-focus_areas:
-  - Azure Cloud Infrastructure & Architecture
-  - Infrastructure as Code (Terraform)
-  - DevOps & CI/CD Pipelines
-  - Cloud Security & DevSecOps
-
-currently_building:
-  - Azure Landing Zone Lab (Enterprise Architecture)
-  - Infrastructure Automation with Terraform & Azure DevOps
+core_competencies:
+  - Multi-Cloud Infrastructure & Architecture (Azure & AWS)
+  - Azure Landing Zone Implementation & Cloud Migration
+  - Infrastructure as Code & Automation (Terraform & Ansible)
+  - CI/CD Pipeline Engineering (GitHub Actions)
+  - Linux System Hardening & Cloud Security (DevSecOps)
 
 motto: "Automate everything, secure by design!"
