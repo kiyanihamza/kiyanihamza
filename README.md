@@ -1,19 +1,45 @@
-<h1 align="center">Hi 👋, I'm hamza kiyani</h1>
-<h3 align="center">Cloud & Infrastructure Engineer | Azure, Terraform & DevOps Enthusiast</h3>
-
-- 🔭 I’m currently working on **Azure Infrastructure, Terraform & DevOps Automation**
-
-- 🌱 I’m currently learning **Advanced Azure DevOps & Cloud Security Best Practices**
-
-- 👯 I’m looking to collaborate on **Cloud Security, DevSecOps & Infrastructure as Code Projects**
-
-- 💬 Ask me about **Azure, Terraform, IaC, CI/CD & Cybersecurity**
-
-- 📫 How to reach me **hamzakiyani561@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<!-- Animated Header Banner with Twinkling Effect -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:00BCF2&height=200&section=header&text=Hamza%20Kiyani&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Cloud%20&%20Infrastructure%20Engineer%20|%20DevSecOps&descAlignY=55&descSize=18" alt="Header" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> </p>
+<!-- Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Cloud+%26+Infrastructure+Engineer+%E2%98%81%EF%B8%8F;Automating+Cloud+Secured+Infrastructures+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Social Badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/votre-nom-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:hamzakiyani561@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<!-- Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+
+<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+
+```yaml
+name: Hamza Kiyani
+role: Cloud & Infrastructure Engineer | DevSecOps
+location: France 🇫🇷
+
+focus_areas:
+  - Azure Cloud Infrastructure & Architecture
+  - Infrastructure as Code (Terraform)
+  - DevOps & CI/CD Pipelines
+  - Cloud Security & DevSecOps
+
+currently_building:
+  - Azure Landing Zone Lab (Enterprise Architecture)
+  - Infrastructure Automation with Terraform & Azure DevOps
+
+motto: "Automate everything, secure by design!"
